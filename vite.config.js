@@ -15,6 +15,7 @@ export default defineConfig({
 				blog: resolve(__dirname, "blog.html"),
 				privacy: resolve(__dirname, "privacy.html"),
 				accountDeletion: resolve(__dirname, "account-deletion.html"),
+				terms: resolve(__dirname, "terms.html"),
 				mobileBenefits: resolve(
 					__dirname,
 					"blog/mobile-invoicing-benefits.html",
