@@ -1,216 +1,365 @@
 import React from "react";
 import NavBar from "../components/NavBar/NavBar";
+import Footer from "../components/Footer/Footer";
 
-const userAccountInformation = [
-	"Username",
-	"Password",
-	"Full Name",
-	"Business",
-	"Name",
-	"Email Address",
-	"Phone Number",
-	"Business Address",
-	"City",
-	"State",
-	"Zip Code",
-	"OAuth Provider (oauth_provider, e.g., Google)",
-	"OAuth ID",
-	"Profile Image",
-	"Business Logo",
-];
+const CONTACT_EMAIL = "contact@lux-it-solutions.com";
 
-const subscriptionInformation = ["User ID", "Subscription Status"];
+const Email = () => <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>;
 
 const Privacy = () => {
 	return (
 		<>
 			<NavBar />
-			<main class="legal">
+			<main className="legal">
 				<h1>Privacy Policy</h1>
-				<section>
-					<h3>1. Introduction</h3>
-					<p>
-						Welcome to Invoice Ways ("we," "us," or "our"), an
-						application developed by Lux IT Solutions. This Privacy
-						Policy outlines how we collect, use, and share
-						information from users ("you" or "users") of our app. By
-						using Invoice Ways, you agree to the terms of this
-						Privacy Policy.
-					</p>
-				</section>
-				<section>
-					<h3>2. Information We Collect</h3>
-
-					<p>We collect the following information from you:</p>
-					<h4>User Account Information:</h4>
-					<ul>
-						{userAccountInformation.map((item) => (
-							<li>{item}</li>
-						))}
-					</ul>
-					<h4>Subscription Information:</h4>
-					<ul>
-						{subscriptionInformation.map((item) => (
-							<li>{item}</li>
-						))}
-					</ul>
-				</section>
-				<section>
-					<h3>3. How We Use Your Information</h3>
-					<p>We use your information for the following purposes:</p>
-
-					<ul>
-						<li>
-							Account Creation and Management: To create, manage,
-							and maintain your user account.
-						</li>
-						<li>
-							Authentication: To authenticate your identity when
-							you log in to Invoice Ways.
-						</li>
-						<li>
-							Service Provision: To provide you with the features
-							and functionalities of Invoice Ways.
-						</li>
-						<li>
-							Payment Processing: To process subscription payments
-							through Stripe.
-						</li>
-						<li>
-							Communication: To communicate with you regarding
-							your account, subscriptions, and updates to our app.
-						</li>
-						<li>
-							Customer Support: To provide customer support and
-							address your inquiries.
-						</li>
-						<li>
-							App Improvement: To analyze usage patterns and
-							improve the functionality and user experience of
-							Invoice Ways.
-						</li>
-						<li>
-							Security: To ensure the security and integrity of
-							our app and protect against fraud.
-						</li>
-					</ul>
-				</section>
+				<p>
+					<strong>Effective date:</strong> December 11, 2026
+				</p>
+				<p>
+					This Privacy Policy explains what information Lux IT
+					Solutions LLC ("InvoiceWays", "we", "us") collects when you
+					use the InvoiceWays mobile apps for iOS and Android, the web
+					app, and related services (together, the "Service"), how we
+					use and share it, and the choices you have. It is part of
+					our <a href="/terms">Terms of Service</a>.
+				</p>
 
 				<section>
-					<h3>4. Information Sharing</h3>
+					<h3>1. Information you give us</h3>
 					<p>
-						We share your information with the following third-party
-						partners:
+						<strong>Account information.</strong> When you create an
+						account we collect your name, username, email address
+						and password. We store passwords only in a protected,
+						one-way form, so no one, including us, can read them. If
+						you sign in with
+						Google or Apple instead, we receive your name, email
+						address and an account identifier from that provider,
+						not your Google or Apple password.
 					</p>
+					<p>
+						<strong>Business profile.</strong> Optionally, your
+						business name, phone number and business address (street,
+						city, state and ZIP code), a profile photo, a business
+						logo and your preferred language.
+					</p>
+					<p>
+						<strong>Your customers and documents.</strong> The
+						information you enter to run your business: your
+						customers' names, email addresses, phone numbers and
+						addresses, and your estimates and invoices (line items,
+						quantities, prices, discounts, totals, numbers and
+						payment status). You decide what to enter, and you are
+						responsible for having the right to give us your
+						customers' information.
+					</p>
+					<p>
+						<strong>Contacts you import.</strong> In the mobile apps
+						you can import customers from your phone's contacts.
+						The app asks for permission first and reads your contacts
+						on your device to show you a list. Only the contacts you
+						select are sent to us, and only their name, email
+						address and phone number. We do not upload your address
+						book.
+					</p>
+					<p>
+						<strong>Photos.</strong> If you add a profile photo or a
+						business logo, the app uses your camera or photo library
+						with your permission. Only the picture you choose is
+						uploaded.
+					</p>
+					<p>
+						<strong>Problem reports.</strong> If you use "Report a
+						problem", the text you type is sent to the service we use
+						to track issues. No account details are attached to it
+						automatically, so please do not include sensitive
+						information.
+					</p>
+					<p>
+						<strong>Messages to us.</strong> If you email us, we
+						keep your message and email address to answer you.
+					</p>
+				</section>
 
-					<ul>
-						<li>
-							Google: For user authentication via Google OAuth.
-						</li>
-						<li>
-							Stripe: For processing subscription payments and
-							managing subscriptions.
-						</li>
-					</ul>
+				<section>
+					<h3>2. Information collected when you use the Service</h3>
+					<p>
+						<strong>Subscriptions.</strong> Paid plans are bought
+						through Apple's App Store or Google Play. We receive
+						purchase information from Apple or Google, such as which
+						plan you bought and whether your subscription is active,
+						so we can confirm your plan. We never receive your card or bank details.
+					</p>
+					<p>
+						<strong>Online invoice payments.</strong> If you accept
+						payments through Stripe, you connect your own Stripe
+						account; Stripe collects the information it needs for
+						that account directly from you. We keep a reference to
+						your Stripe account and, for each payment, its amount
+						and status. Your customers enter
+						their card details on Stripe's checkout page; we never
+						see or store them.
+					</p>
+					<p>
+						<strong>Plan usage.</strong> To apply the free plan's
+						limits, we record each invoice and estimate PDF you
+						create, with your email address, the document type,
+						date and whether it was free.
+					</p>
+					<p>
+						<strong>Server logs.</strong> Like most online services,
+						our servers log requests to the Service, including your
+						IP address, the time and basic technical information
+						about the request. We use logs to keep the Service
+						running, fix errors and protect against abuse. We do
+						not use IP addresses to determine your location.
+					</p>
+					<p>
+						<strong>On your device.</strong> The apps keep you
+						signed in by storing sign-in information on your device.
+						On iOS, the app can remember your login in your device's
+						secure storage so you can sign in again quickly; it
+						stays on your device.
+					</p>
+				</section>
 
-					<p>
-						We do not sell or rent your personal information to
-						third parties for marketing purposes. We will only share
-						your information with third parties as described in this
-						Privacy Policy or with your explicit consent.
-					</p>
-				</section>
 				<section>
-					<h3>5. Data Security</h3>
-					<p>
-						We implement security measures, including HTTPS
-						encryption and secure server infrastructure, to protect
-						your information from unauthorized access, use, or
-						disclosure. However, please be aware that no method of
-						transmission over the internet or method of electronic
-						storage is 100% secure.
-					</p>
-				</section>
-				<section>
-					<h3>6. Data Retention</h3>
-					<p>
-						We retain your personal information for as long as
-						necessary to provide you with our services, comply with
-						legal obligations, resolve disputes, and enforce our
-						agreements. Payment data is retained for 7 years due to
-						legal requirements, while account data is retained as
-						long as your account is active.
-					</p>
-				</section>
-				<section>
-					<h3>7. Your Rights</h3>
-					<p>
-						You have the following rights regarding your personal
-						information:
-					</p>
+					<h3>3. What we do not collect</h3>
 					<ul>
 						<li>
-							Access: You can request access to the personal
-							information we hold about you.
+							We do not collect your precise or approximate
+							location.
 						</li>
 						<li>
-							Correction: You can request that we correct any
-							inaccurate or incomplete information.
+							We do not use advertising identifiers, show ads, or
+							use third-party analytics or tracking tools in the
+							apps.
+						</li>
+						<li>We do not sell your personal information.</li>
+						<li>
+							We do not share your personal information for
+							cross-context behavioral advertising.
+						</li>
+					</ul>
+				</section>
+
+				<section>
+					<h3>4. How we use information</h3>
+					<ul>
+						<li>
+							To provide the Service: create and manage your
+							account, store your customers and documents, generate
+							PDFs of your estimates and invoices, and sync your
+							data across your devices.
 						</li>
 						<li>
-							Deletion: You can request that we delete your
-							personal information, subject to certain exceptions.
+							To sign you in and keep your account secure,
+							including verifying your email address and resetting
+							your password.
 						</li>
 						<li>
-							Objection: You can object to our processing of your
-							personal information.
+							To confirm your subscription with Apple or Google,
+							apply plan limits, and process online invoice
+							payments through Stripe.
 						</li>
 						<li>
-							Data Portability: You can request a copy of your
-							personal data in a structured, commonly used, and
-							machine-readable format.
+							To send you service emails, such as email
+							verification, password resets and payment
+							notifications.
+						</li>
+						<li>To answer your questions and problem reports.</li>
+						<li>
+							To find and fix errors, prevent fraud and abuse, and
+							improve the Service.
+						</li>
+						<li>To comply with the law and enforce our Terms.</li>
+					</ul>
+				</section>
+
+				<section>
+					<h3>5. How we share information</h3>
+					<p>
+						We share information only as described here, or with
+						your consent:
+					</p>
+					<ul>
+						<li>
+							<strong>People you send documents to.</strong> When
+							you send an estimate or invoice, your customer
+							receives it with the business details and logo you
+							added to it.
+						</li>
+						<li>
+							<strong>Stripe</strong>, to process online invoice
+							payments for businesses that connect a Stripe
+							account. Stripe's use of information is governed by
+							the{" "}
+							<a href="https://stripe.com/privacy">
+								Stripe Privacy Policy
+							</a>
+							.
+						</li>
+						<li>
+							<strong>Apple and Google</strong>, to sign you in if
+							you choose Sign in with Apple or Google, and to
+							process and verify App Store and Google Play
+							subscriptions.
+						</li>
+						<li>
+							<strong>Service providers</strong> that work on our
+							behalf: hosting for our servers and websites, email
+							delivery for the emails the Service sends, and issue
+							tracking for the problem reports you send us.
+						</li>
+						<li>
+							<strong>Legal and safety.</strong> When the law
+							requires it, or to protect the rights, safety and
+							property of our users, the public or us.
+						</li>
+						<li>
+							<strong>Business transfers.</strong> If we are
+							involved in a merger, acquisition or sale of the
+							Service, information may be transferred as part of
+							that deal, under this policy.
 						</li>
 					</ul>
 					<p>
-						To exercise these rights, please contact us at the email
-						address provided below.
+						Our service providers may use your information only to
+						provide their services to us.
 					</p>
 				</section>
 
 				<section>
-					<h3>8. Children's Privacy</h3>
+					<h3>6. Security</h3>
 					<p>
-						Invoice Ways is not intended for children under the age
-						of 18. We do not knowingly collect personal information
-						from children under this age. If we become aware that we
-						have collected personal information from a child under
-						this age, we will take steps to delete it.
+						Information sent between the apps and our servers is
+						encrypted in transit (HTTPS). Passwords are hashed, and
+						access to our systems is limited to people who need it to
+						run the Service. No system is perfectly secure, so we
+						cannot guarantee absolute security; please use a strong,
+						unique password.
 					</p>
 				</section>
+
 				<section>
-					<h3>9. Changes to This Privacy Policy</h3>
+					<h3>
+						7. How long we keep information, and deleting your
+						account
+					</h3>
 					<p>
-						We may update this Privacy Policy from time to time. We
-						will notify you of any changes by posting the new
-						Privacy Policy on this page. This policy is reviewed
-						annually.
+						We keep your account information, customers and
+						documents while your account is active.
+					</p>
+					<p>
+						You can delete your account at any time in the app
+						(Account settings), or by following the steps on our{" "}
+						<a href="/account-deletion">Account Deletion</a> page.
+						When you delete your account, we delete or anonymize
+						your account information, business profile, customers,
+						estimates, invoices and uploaded images within 30 days,
+						except for:
+					</p>
+					<ul>
+						<li>
+							the plan usage records described in section 2 (your
+							email address and the dates of documents you
+							created), which we keep so that free-plan limits
+							cannot be reset by creating a new account;
+						</li>
+						<li>
+							records we must keep by law, for example for tax or
+							accounting, or to resolve disputes and enforce our
+							Terms.
+						</li>
+					</ul>
+					<p>
+						Server logs are overwritten automatically on a rolling
+						basis. Deleting your account does not cancel an App Store
+						or Google Play subscription; cancel it in your store
+						account settings. Information that Stripe, Apple or
+						Google hold is kept under their own policies.
 					</p>
 				</section>
+
 				<section>
-					<h3>10. Contact Us</h3>
+					<h3>8. Your choices and rights</h3>
+					<ul>
+						<li>
+							<strong>Access and correction.</strong> You can see
+							and edit your profile, customers and documents in the
+							app at any time.
+						</li>
+						<li>
+							<strong>Deletion.</strong> You can delete your
+							account as described in section 7.
+						</li>
+						<li>
+							<strong>Permissions.</strong> You can turn off
+							access to contacts, camera and photos in your phone's
+							settings at any time. The rest of the app keeps
+							working.
+						</li>
+						<li>
+							<strong>Emails.</strong> We send only service emails
+							needed to run your account, not marketing.
+						</li>
+					</ul>
 					<p>
-						If you have any questions about this Privacy Policy,
-						please contact us at:
+						Depending on where you live, for example in California
+						or the European Economic Area, you may have the right to
+						request a copy of your personal information, ask us to
+						correct or delete it, object to or restrict certain
+						processing, or receive it in a portable format. To make
+						a request, email us at <Email /> from the address on
+						your account. We will respond within the time the law
+						requires and will not discriminate against you for using
+						these rights. You may also complain to your local data
+						protection authority.
 					</p>
-					<a href="mailto:contact@lux-it-solutions.com">
-						contact@lux-it-solutions.com
-					</a>
-					<p>Lux IT Solutions</p>
-					<a href="https://lux-it-solutions.com">
-						lux-it-solutions.com
-					</a>
+				</section>
+
+				<section>
+					<h3>9. Where we process information</h3>
+					<p>
+						We are based in the United States, and we and our service
+						providers may process your information in the United
+						States and other countries, whose data protection laws
+						may differ from those where you live. Where the law
+						requires, we use appropriate safeguards for these
+						transfers.
+					</p>
+				</section>
+
+				<section>
+					<h3>10. Children</h3>
+					<p>
+						The Service is for businesses and adults. It is not
+						intended for anyone under 18, and we do not knowingly
+						collect personal information from children. If you
+						believe a child has given us personal information,
+						contact us and we will delete it.
+					</p>
+				</section>
+
+				<section>
+					<h3>11. Changes to this policy</h3>
+					<p>
+						We may update this Privacy Policy from time to time. The
+						date at the top shows when it last changed. If a change
+						is material, we will tell you in the app or by email at
+						least 15 days before it takes effect.
+					</p>
+				</section>
+
+				<section>
+					<h3>12. Contact us</h3>
+					<p>
+						Questions or requests about your privacy: <Email />
+					</p>
+					<p>Lux IT Solutions LLC</p>
+					<p>In the app: Account → Report a problem</p>
 				</section>
 			</main>
+			<Footer />
 		</>
 	);
 };
