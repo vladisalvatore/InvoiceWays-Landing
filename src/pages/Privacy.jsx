@@ -29,8 +29,9 @@ const Privacy = () => {
 					<p>
 						<strong>Account information.</strong> When you create an
 						account we collect your name, username, email address
-						and password. We store passwords only in hashed form
-						(bcrypt); we cannot read them. If you sign in with
+						and password. We store passwords only in a protected,
+						one-way form, so no one, including us, can read them. If
+						you sign in with
 						Google or Apple instead, we receive your name, email
 						address and an account identifier from that provider,
 						not your Google or Apple password.
@@ -68,8 +69,8 @@ const Privacy = () => {
 					</p>
 					<p>
 						<strong>Problem reports.</strong> If you use "Report a
-						problem", the text you type is sent to our issue tracker
-						(Trello). No account details are attached to it
+						problem", the text you type is sent to the service we use
+						to track issues. No account details are attached to it
 						automatically, so please do not include sensitive
 						information.
 					</p>
@@ -84,18 +85,17 @@ const Privacy = () => {
 					<p>
 						<strong>Subscriptions.</strong> Paid plans are bought
 						through Apple's App Store or Google Play. We receive
-						purchase information from Apple or Google, such as
-						transaction identifiers, purchase tokens, the product
-						and the subscription status, so we can confirm your
-						plan. We never receive your card or bank details.
+						purchase information from Apple or Google, such as which
+						plan you bought and whether your subscription is active,
+						so we can confirm your plan. We never receive your card or bank details.
 					</p>
 					<p>
 						<strong>Online invoice payments.</strong> If you accept
 						payments through Stripe, you connect your own Stripe
 						account; Stripe collects the information it needs for
-						that account directly from you. We store your Stripe
-						account ID, and for each payment the Stripe checkout
-						session ID, amount and status. Your customers enter
+						that account directly from you. We keep a reference to
+						your Stripe account and, for each payment, its amount
+						and status. Your customers enter
 						their card details on Stripe's checkout page; we never
 						see or store them.
 					</p>
@@ -108,18 +108,17 @@ const Privacy = () => {
 					<p>
 						<strong>Server logs.</strong> Like most online services,
 						our servers log requests to the Service, including your
-						IP address, the address requested, the time and
-						technical headers. We use logs to keep the Service
+						IP address, the time and basic technical information
+						about the request. We use logs to keep the Service
 						running, fix errors and protect against abuse. We do
 						not use IP addresses to determine your location.
 					</p>
 					<p>
 						<strong>On your device.</strong> The apps keep you
-						signed in by storing a session token on your device (in
-						the browser's local storage on the web). On iOS, if you
-						sign in with a password, the app saves your login in the
-						iOS Keychain on your device so you can sign in again
-						quickly; it is not sent to us.
+						signed in by storing sign-in information on your device.
+						On iOS, the app can remember your login in your device's
+						secure storage so you can sign in again quickly; it
+						stays on your device.
 					</p>
 				</section>
 
@@ -206,17 +205,10 @@ const Privacy = () => {
 							subscriptions.
 						</li>
 						<li>
-							<strong>Microsoft</strong> (Microsoft 365), which
-							delivers the emails the Service sends.
-						</li>
-						<li>
-							<strong>Atlassian (Trello)</strong>, which stores the
-							problem reports you send us.
-						</li>
-						<li>
-							<strong>Hosting providers</strong> that run our
-							servers and websites, such as Netlify for our
-							websites.
+							<strong>Service providers</strong> that work on our
+							behalf: hosting for our servers and websites, email
+							delivery for the emails the Service sends, and issue
+							tracking for the problem reports you send us.
 						</li>
 						<li>
 							<strong>Legal and safety.</strong> When the law
