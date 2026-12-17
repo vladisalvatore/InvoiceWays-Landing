@@ -1,11 +1,5 @@
-import React from "react";
-import ReactDOM from "react-dom/client";
-import "../styles.css";
-import { HelmetProvider } from "react-helmet-async";
+import mount from "./mount";
 import Privacy from "./pages/Privacy";
 
-ReactDOM.createRoot(document.getElementById("root")).render(
-	<HelmetProvider>
-		<Privacy />
-	</HelmetProvider>,
-);
+mount(Privacy);
+export default Privacy;

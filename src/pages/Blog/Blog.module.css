@@ -1,9 +1,8 @@
 .blogIndex {
 	max-width: 1140px;
-	min-height: 100vh;
+	padding-block: 48px 80px;
 	margin: 0 auto;
-	padding: 1rem;
-	font-family: system-ui, sans-serif;
+	padding-inline: 1rem;
 }
 
 .blogTitle {
@@ -40,7 +39,7 @@
 }
 
 .cardImageWrapper {
-	height: 160px;
+	aspect-ratio: 16 / 9;
 	overflow: hidden;
 }
 
@@ -61,6 +60,6 @@
 }
 
 .cardExcerpt {
-	color: #6b7280;
+	color: #50617c;
 	font-size: 0.9375rem;
 }

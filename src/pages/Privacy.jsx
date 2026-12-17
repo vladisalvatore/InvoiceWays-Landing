@@ -10,7 +10,7 @@ const Privacy = () => {
 	return (
 		<>
 			<NavBar />
-			<main className="legal">
+			<main id="main" className="legal">
 				<h1>Privacy Policy</h1>
 				<p>
 					<strong>Effective date:</strong> December 11, 2026
