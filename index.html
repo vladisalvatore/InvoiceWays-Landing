@@ -1,68 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 	<head>
-		<!-- GLOBAL head block: shared fonts & CSS -->
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<link rel="icon" href="/assets/logo.png" />
-		<link
-			rel="stylesheet"
-			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-		/>
-		<link
-			rel="preload"
-			href="/fonts/Montserrat/Montserrat-VariableFont_wght.ttf"
-			as="font"
-			type="font/ttf"
-			crossorigin
-		/>
+		<meta name="theme-color" content="#07132d" />
+		<link rel="icon" href="/images/mark.svg" type="image/svg+xml" />
+		<link rel="preload" href="/images/inter.woff2" as="font" type="font/woff2" crossorigin />
 		<link rel="stylesheet" href="/styles.css" />
-
-		<!-- Page-specific SEO -->
-		<title>
-			Invoice Ways | Free Invoice & Estimate App for Contractors
-		</title>
-		<meta
-			name="description"
-			content="Create professional invoices, estimates, and track projects in seconds."
-		/>
+		<title>Invoice &amp; Estimate App for Contractors | InvoiceWays</title>
+		<meta name="description" content="Send estimates and invoices from your phone and track payments. Your first 10 invoices and 10 estimates are free. Subscribe to create more." />
+		<meta name="robots" content="max-image-preview:large" />
 		<link rel="canonical" href="https://invoiceways.com/" />
-
-		<!-- Open Graph -->
+		<meta property="og:site_name" content="InvoiceWays" />
 		<meta property="og:type" content="website" />
 		<meta property="og:url" content="https://invoiceways.com/" />
-		<meta
-			property="og:title"
-			content="Invoice Ways - Invoice & Estimate App for Contractors"
-		/>
-		<meta
-			property="og:description"
-			content="Create professional invoices, estimates, and track projects in seconds."
-		/>
-		<meta
-			property="og:image"
-			content="/assets/invoice-ways-main-graphic.webp"
-		/>
-
-		<!-- Twitter -->
+		<meta property="og:title" content="Invoice &amp; Estimate App for Contractors | InvoiceWays" />
+		<meta property="og:description" content="Send estimates and invoices from your phone and track payments. Your first 10 invoices and 10 estimates are free. Subscribe to create more." />
+		<meta property="og:image" content="https://invoiceways.com/images/invoiceways-share.jpg" />
+		<meta property="og:image:alt" content="InvoiceWays mobile invoicing app and payment dashboard" />
 		<meta name="twitter:card" content="summary_large_image" />
-		<meta
-			name="twitter:title"
-			content="Invoice Ways - Invoice & Estimate App for Contractors"
-		/>
-		<meta
-			name="twitter:description"
-			content="Create professional invoices, estimates, and track projects in seconds."
-		/>
-		<meta
-			name="twitter:image"
-			content="https://invoiceways.com/assets/invoice-ways-main-graphic-x-card.png"
-		/>
-		<meta
-			name="twitter:image:alt"
-			content="Invoice Ways app graphic - Create invoices & estimates"
-		/>
-
+		<meta name="twitter:title" content="Invoice &amp; Estimate App for Contractors | InvoiceWays" />
+		<meta name="twitter:description" content="Send estimates and invoices from your phone and track payments. Your first 10 invoices and 10 estimates are free. Subscribe to create more." />
+		<meta name="twitter:image" content="https://invoiceways.com/images/invoiceways-share.jpg" />
+		<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@graph": [
+				{
+					"@type": "Organization",
+					"@id": "https://invoiceways.com/#company",
+					"name": "Lux IT Solutions LLC",
+					"url": "https://invoiceways.com/about",
+					"logo": "https://invoiceways.com/images/mark.svg"
+				},
+				{
+					"@type": "WebSite",
+					"@id": "https://invoiceways.com/#site",
+					"url": "https://invoiceways.com/",
+					"name": "InvoiceWays",
+					"alternateName": "Invoice Ways",
+					"publisher": {
+						"@id": "https://invoiceways.com/#company"
+					}
+				},
+				{
+					"@type": "SoftwareApplication",
+					"name": "InvoiceWays",
+					"url": "https://invoiceways.com/",
+					"applicationCategory": "BusinessApplication",
+					"operatingSystem": "iOS, Android, Web",
+					"publisher": {
+						"@id": "https://invoiceways.com/#company"
+					},
+					"image": "https://invoiceways.com/images/invoiceways-share.jpg",
+					"screenshot": "https://invoiceways.com/images/dashboard.webp",
+					"description": "Send estimates and invoices from your phone and track payments. Your first 10 invoices and 10 estimates are free. Subscribe to create more.",
+					"downloadUrl": [
+						"https://apps.apple.com/us/app/invoice-ways/id6743766415",
+						"https://play.google.com/store/apps/details?id=com.invoicewaysmobile"
+					],
+					"offers": [
+						{
+							"@type": "Offer",
+							"price": 0,
+							"priceCurrency": "USD",
+							"url": "https://invoiceways.com/pricing",
+							"name": "First 10 invoices and 10 estimates"
+						},
+						{
+							"@type": "Offer",
+							"price": "6.99",
+							"priceCurrency": "USD",
+							"url": "https://invoiceways.com/pricing",
+							"name": "Monthly subscription"
+						}
+					]
+				}
+			]
+		}
+		</script>
 		<!-- Meta Pixel Code -->
 		<script>
 			!(function (f, b, e, v, n, t, s) {
@@ -95,7 +111,6 @@
 		<!-- End Meta Pixel Code -->
 	</head>
 	<body>
-		<noscript>You need JavaScript to run this site.</noscript>
 		<!-- Meta Pixel Code -->
 		<noscript
 			><img
@@ -106,8 +121,6 @@
 		/></noscript>
 		<!-- End Meta Pixel Code -->
 		<div id="root"></div>
-
-		<!-- Each page points to its *own* entry file -->
 		<script type="module" src="/src/main-index.jsx"></script>
 	</body>
 </html>

@@ -8,18 +8,18 @@ import Footer from "../../components/Footer/Footer";
  */
 const posts = [
 	{
-		slug: "blog/mobile-invoicing-benefits",
+		slug: "/blog/mobile-invoicing-benefits",
 		title: "Mobile Invoicing App Benefits for Contractors & Freelancers",
 		excerpt:
-			"Discover how a mobile invoicing & estimating app helps contractors and freelancers work smarter and get paid faster with Invoice Ways.",
-		img: "/assets/blog/mobile-invoicing-benefits.png",
+			"Follow a fence repair job from the first walkthrough to the final payment, including how to record a deposit.",
+		img: "/images/mobile-invoicing-benefits.webp",
 	},
 	{
-		slug: "blog/mobile-estimates-vs-word-docs",
-		title: "Why Mobile Estimates Beat Word Docs in 2025",
+		slug: "/blog/mobile-estimates-vs-word-docs",
+		title: "Mobile Estimates vs. Word Templates for Contractors",
 		excerpt:
-			"Six reasons contractors are ditching Word docs for mobile estimating—and winning jobs faster.",
-		img: "/assets/blog/mobile-estimates-vs-docs.png",
+			"Compare two ways to quote a job, update the scope and send the final bill.",
+		img: "/images/mobile-estimates-vs-docs.webp",
 	},
 	// 🔜  Add more posts here as you publish them
 ];
@@ -31,7 +31,7 @@ const Blog = () => (
 		<header className="hero">
 			<div className="container hero-content">
 				<div className="page-hero-text">
-					<h1>Invoice Ways Blog</h1>
+					<h1>Invoicing and estimating guides</h1>
 				</div>
 			</div>
 		</header>

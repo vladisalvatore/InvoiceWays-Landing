@@ -1,11 +1,13 @@
 import React from "react";
 import NavBar from "../components/NavBar/NavBar";
 
+import Footer from "../components/Footer/Footer";
+
 const AccountDeletion = () => {
 	return (
 		<>
 			<NavBar />
-			<main class="legal">
+			<main id="main" className="legal">
 				<h1>Account Deletion</h1>
 				<section>
 					<h3>Account Deletion Request</h3>
@@ -38,12 +40,12 @@ const AccountDeletion = () => {
 						<li>
 							A brief statement that you want your account deleted
 						</li>
+					</ul>
 						<p>
 							We may need to verify your identity before
 							processing your request in order to protect your
 							account and personal information.
 						</p>
-					</ul>
 					<h4>What Happens When You Request Deletion</h4>
 					<p>
 						When your account deletion request is approved and
@@ -101,6 +103,7 @@ const AccountDeletion = () => {
 					</p>
 				</section>
 			</main>
+			<Footer />
 		</>
 	);
 };

@@ -1,11 +1,5 @@
-import React from "react";
-import ReactDOM from "react-dom/client";
-import Features from "./pages/Features/Features.jsx";
-// import "../styles.css";
-import { HelmetProvider } from "react-helmet-async";
+import mount from "./mount";
+import Features from "./pages/Features/Features";
 
-ReactDOM.createRoot(document.getElementById("root")).render(
-	<HelmetProvider>
-		<Features />
-	</HelmetProvider>
-);
+mount(Features);
+export default Features;

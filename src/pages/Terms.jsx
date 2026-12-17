@@ -10,7 +10,7 @@ const Terms = () => {
 	return (
 		<>
 			<NavBar />
-			<main className="legal">
+			<main id="main" className="legal">
 				<h1>Terms of Service</h1>
 				<p>
 					<strong>Effective date:</strong> December 11, 2026
@@ -91,11 +91,11 @@ const Terms = () => {
 					<h3>4. Plans, subscriptions and billing</h3>
 					<p>
 						<strong>Free plan.</strong> You can create up to 10
-						invoices and 10 estimates at no cost. After that,
-						documents you create carry an InvoiceWays watermark
-						unless you subscribe. We may change the free plan's
-						limits, but changes will not add watermarks to documents
-						you have already created.
+						invoices and 10 estimates at no cost. These limits apply
+						separately. Once you reach the limit for invoices or
+						estimates, you need an active subscription to create more
+						documents of that type. We may change the free plan's
+						limits.
 					</p>
 					<p>
 						<strong>Paid subscription.</strong> The paid plan costs

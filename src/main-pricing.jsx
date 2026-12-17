@@ -1,10 +1,5 @@
-import React from "react";
-import ReactDOM from "react-dom/client";
-import Pricing from "./pages/Pricing/Pricing.jsx";
-import { HelmetProvider } from "react-helmet-async";
+import mount from "./mount";
+import Pricing from "./pages/Pricing/Pricing";
 
-ReactDOM.createRoot(document.getElementById("root")).render(
-	<HelmetProvider>
-		<Pricing />
-	</HelmetProvider>
-);
+mount(Pricing);
+export default Pricing;

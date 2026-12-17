@@ -1,120 +1,41 @@
-import React from "react";
-import { Helmet } from "react-helmet-async";
-import styles from "./Features.module.css";
 import NavBar from "../../components/NavBar/NavBar";
+import Footer from "../../components/Footer/Footer";
+import { Arrow, Download, Phone } from "../../components/Product";
+import { screens } from "../screens";
+import styles from "./Features.module.css";
 
 export default function Features() {
-	return (
-		<>
-			<Helmet>
-				<title>Features – InvoiceWays</title>
-				<meta
-					name="description"
-					content="Explore every tool that helps contractors create invoices, track projects and get paid faster."
-				/>
-			</Helmet>
-
-			<NavBar />
-
-			{/* ---------- HERO ---------- */}
+	return <>
+		<NavBar />
+		<main id="main">
 			<header className="hero">
-				<div className="container hero-content">
-					<div className="page-hero-text">
-						<h1>
-							Everything You Need&nbsp;&mdash; Nothing You Don’t
-						</h1>
-						<p>
-							From quick-fire estimates to detailed project
-							tracking, InvoiceWays keeps your business moving and
-							your cash-flow healthy.
-						</p>
-					</div>
+				<div className="hero-content">
+					<p className="kicker">Features</p>
+					<h1>Estimates, invoices and payment tracking for contractors</h1>
+					<p>Follow a job from the first quote to your annual report.</p>
 				</div>
 			</header>
-
-			{/* ---------- FEATURE GRID ---------- */}
-			<section className="section light">
-				<h2 className={styles.heading}>Core Features</h2>
-
-				<div className="container">
-					<div className={styles.cards}>
-						{/* Each card */}
-						<FeatureCard
-							title="Fast Estimates"
-							img="assets/EstimatePDF.png"
-							text="Create polished estimates on-site and send to clients in seconds."
-						/>
-						<FeatureCard
-							title="Professional Invoices"
-							img="assets/InvoiceDS.png"
-							text="Generate branded PDFs and track payment status at a glance."
-						/>
-						<FeatureCard
-							title="Project Tracking"
-							img="assets/Dashboard.png"
-							text="Monitor active jobs, profits and timelines from one dashboard."
-						/>
-						<FeatureCard
-							title="Customer Manager"
-							img="assets/Customers.png"
-							text="Store client details and view every invoice &amp; estimate in context."
-						/>
-						<FeatureCard
-							title="Styled Templates"
-							img="assets/Styles.png"
-							text="Choose from multiple themes to match your brand."
-						/>
-						{/* <FeatureCard
-							title="Mobile &amp; Web Sync"
-							img="assets/Sync.png"
-							text="Work anywhere—changes sync instantly across devices."
-						/> */}
-					</div>
-				</div>
-			</section>
-
-			{/* ---------- CTA ---------- */}
-			<section className="bottom-section cta">
-				<div className="bottom-features">
-					<div>
-						<h2>Ready to try InvoiceWays?</h2>
-						<p>
-							Sign up free and get 10 invoices &amp; 10 estimates
-							on us.
-						</p>
-					</div>
-					<a
-						href="https://app.invoiceways.com"
-						className="btn-primary btn-cta"
-					>
-						Get Started
-					</a>
-				</div>
-			</section>
-
-			{/* ---------- FOOTER ---------- */}
-			<footer>
-				<div className="container footer-content">
-					<div className="footer-links">
-						<a href="https://app.invoiceways.com/privacy">
-							Privacy Policy
-						</a>
-						<a href="#">Terms of Service</a>
-					</div>
-					<p>© 2025 Lux IT Solutions. All rights reserved.</p>
-				</div>
-			</footer>
-		</>
-	);
-}
-
-/* ----- small helper component ----- */
-function FeatureCard({ title, img, text }) {
-	return (
-		<div className={styles.card}>
-			<img src={img} alt={title} className={styles.cardImg} />
-			<h3 className={styles.cardTitle}>{title}</h3>
-			<p className={styles.cardText}>{text}</p>
-		</div>
-	);
+			<div className={`wrap block ${styles.list}`}>
+				{screens.map(({id, title, text, alt}, i) => (
+					<section key={id} id={id} className={styles.feature}>
+						<div className={styles.image}>
+							{id === "summary" || id === "approval" ?
+								<img src={`/images/${id}.webp`} srcSet={`/images/${id}-560.webp 560w, /images/${id}.webp 840w`} sizes="260px" width="840" height="1826" loading="lazy" alt={alt} /> :
+								<Phone screen={id} alt={alt} hero={!i} />}
+						</div>
+						<div>
+							<p className="kicker">0{i + 1} / 07</p>
+							<h2>{title}</h2>
+							<p className={styles.description}>{text}</p>
+							{i === 0 && <a className="link" href="/blog/mobile-estimates-vs-word-docs">Compare mobile estimates with Word <Arrow /></a>}
+							{i === 5 && <p>To collect payments online, connect a Stripe account and send a payment link. <a href="/terms">Review fees and terms</a>.</p>}
+							{i === screens.length - 1 && <a className="link" href="/pricing">Compare plans <Arrow /></a>}
+						</div>
+					</section>
+				))}
+			</div>
+			<Download />
+		</main>
+		<Footer />
+	</>;
 }
