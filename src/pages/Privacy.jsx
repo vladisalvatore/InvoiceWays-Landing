@@ -13,7 +13,7 @@ const Privacy = () => {
 			<main id="main" className="legal">
 				<h1>Privacy Policy</h1>
 				<p>
-					<strong>Effective date:</strong> December 11, 2026
+					<strong>Effective date:</strong> December 22, 2026
 				</p>
 				<p>
 					This Privacy Policy explains what information Lux IT
@@ -114,6 +114,20 @@ const Privacy = () => {
 						not use IP addresses to determine your location.
 					</p>
 					<p>
+						<strong>Advertising measurement (mobile apps).</strong>{" "}
+						We advertise InvoiceWays on Facebook and Instagram. To
+						learn which ads bring people to the app, the iOS and
+						Android apps include Meta's software development kit,
+						which sends Meta app events (installing and opening the
+						app, creating an account and buying a subscription),
+						basic device information (device model, operating system
+						and app version) and your device's advertising
+						identifier: on Android, the Google advertising ID; on
+						iPhone, Apple's advertising identifier only if you allow
+						the app to track you when it asks. The web app does not
+						use it.
+					</p>
+					<p>
 						<strong>On your device.</strong> The apps keep you
 						signed in by storing sign-in information on your device.
 						On iOS, the app can remember your login in your device's
@@ -129,16 +143,13 @@ const Privacy = () => {
 							We do not collect your precise or approximate
 							location.
 						</li>
+						<li>We do not show ads in the Service.</li>
 						<li>
-							We do not use advertising identifiers, show ads, or
-							use third-party analytics or tracking tools in the
-							apps.
+							We never send Meta or any advertising partner your
+							customers, estimates, invoices, payment details or
+							business profile.
 						</li>
 						<li>We do not sell your personal information.</li>
-						<li>
-							We do not share your personal information for
-							cross-context behavioral advertising.
-						</li>
 					</ul>
 				</section>
 
@@ -165,6 +176,10 @@ const Privacy = () => {
 							To send you service emails, such as email
 							verification, password resets and payment
 							notifications.
+						</li>
+						<li>
+							To measure how well our ads on Facebook and Instagram
+							work, as described in section 2.
 						</li>
 						<li>To answer your questions and problem reports.</li>
 						<li>
@@ -203,6 +218,18 @@ const Privacy = () => {
 							you choose Sign in with Apple or Google, and to
 							process and verify App Store and Google Play
 							subscriptions.
+						</li>
+						<li>
+							<strong>Meta Platforms</strong> (Facebook and
+							Instagram), which receives the app events, device
+							information and advertising identifier described in
+							section 2 to measure our ads, and may link them to your
+							Facebook or Instagram account. Meta's use of
+							information is governed by the{" "}
+							<a href="https://www.facebook.com/privacy/policy">
+								Meta Privacy Policy
+							</a>
+							.
 						</li>
 						<li>
 							<strong>Service providers</strong> that work on our
@@ -297,6 +324,17 @@ const Privacy = () => {
 							access to contacts, camera and photos in your phone's
 							settings at any time. The rest of the app keeps
 							working.
+						</li>
+						<li>
+							<strong>Advertising.</strong> On iPhone the app asks
+							before tracking you; you can change your answer in
+							Settings → Privacy &amp; Security → Tracking. On
+							Android you can delete or reset your advertising ID in
+							your phone's settings (Settings → Google → Ads, or
+							Settings → Privacy → Ads). In your Facebook or
+							Instagram account you can review and disconnect
+							activity that apps share with Meta under "Your activity
+							off Meta technologies".
 						</li>
 						<li>
 							<strong>Emails.</strong> We send only service emails
