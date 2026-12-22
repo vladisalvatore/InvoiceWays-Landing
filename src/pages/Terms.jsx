@@ -13,7 +13,7 @@ const Terms = () => {
 			<main id="main" className="legal">
 				<h1>Terms of Service</h1>
 				<p>
-					<strong>Effective date:</strong> December 11, 2026
+					<strong>Effective date:</strong> December 22, 2026
 				</p>
 				<p>
 					These Terms of Service ("Terms") are an agreement between
@@ -449,8 +449,8 @@ const Terms = () => {
 					<h3>15. Changes to these Terms</h3>
 					<p>
 						We may update these Terms from time to time. If a change
-						is material, we will tell you in the app or by email at
-						least 15 days before it takes effect. The date at the
+						is material, we will also tell you about it in the app or
+						by email. The date at the
 						top shows when these Terms last changed. If you keep
 						using the Service after a change takes effect, you
 						accept the updated Terms. If you do not agree, stop
