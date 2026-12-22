@@ -383,8 +383,8 @@ const Privacy = () => {
 					<p>
 						We may update this Privacy Policy from time to time. The
 						date at the top shows when it last changed. If a change
-						is material, we will tell you in the app or by email at
-						least 15 days before it takes effect.
+						is material, we will also tell you about it in the app or
+						by email.
 					</p>
 				</section>
 
